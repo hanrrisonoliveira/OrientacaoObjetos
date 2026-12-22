@@ -1,4 +1,4 @@
-# 🚗 LasanhaMotors
+# OrientacaoObjetos
 
 Projeto de estudo em **TypeScript** que simula o estoque de uma concessionária de veículos. O objetivo é praticar os **4 pilares da Orientação a Objetos**: abstração, encapsulamento, herança e polimorfismo.
 
