@@ -1,4 +1,4 @@
-class Veiculo { //classe
+export class Veiculo { //classe
   readonly marca: string; 
   readonly modelo: string;
   private _preco: number; ; //só a própria classe pode acessar essa propriedade
@@ -37,13 +37,3 @@ class Veiculo { //classe
     }
   }
 }
-
-const meuVeiculo = new Veiculo('Fiat', 'Uno', 50000); //objeto
-
-meuVeiculo.alterarPreco(25000);
-console.log(meuVeiculo.marca);
-console.log(meuVeiculo.modelo);
-console.log(meuVeiculo.preco);
-console.log(meuVeiculo.vendido);
-meuVeiculo.vender();
-console.log(meuVeiculo.vendido);
