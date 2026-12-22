@@ -1,10 +1,10 @@
-class Veiculo {
+class Veiculo { //classe
   readonly marca: string;
   readonly modelo: string;
   private _preco: number;
   private _vendido = false;
 
-  constructor(marca: string, modelo: string, preco: number) {
+  constructor(marca: string, modelo: string, preco: number) { //toda vez que instanciamos a classe, o construtor é chamado
     this.marca = marca;
     this.modelo = modelo;
     this.validarPreco(preco);
@@ -38,7 +38,8 @@ class Veiculo {
   }
 }
 
-const meuVeiculo = new Veiculo('Fiat', 'Uno', 50000);
+const meuVeiculo = new Veiculo('Fiat', 'Uno', 50000); //objeto
+
 meuVeiculo.alterarPreco(25000);
 console.log(meuVeiculo.marca);
 console.log(meuVeiculo.modelo);
