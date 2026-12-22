@@ -1,4 +1,4 @@
-export class Veiculo { //classe
+export abstract class Veiculo { //classe
   readonly marca: string; 
   readonly modelo: string;
   private _preco: number; ; //só a própria classe pode acessar essa propriedade
@@ -10,6 +10,8 @@ export class Veiculo { //classe
     this.validarPreco(preco);
     this._preco = preco;
   }
+
+  abstract calcularRevisao(): number; //Abstract: não tem implementação na classe pai, mas obriga as classes filhas a implementarem esse método
 
   get preco(): number {
     return this._preco;
